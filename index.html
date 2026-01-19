@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JS Playground</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>JS Playground</h1>
+      <p>動作確認しながら学ぶための雛形です。</p>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <h2>DOM / Events</h2>
+        <p id="dom-text">ここが変わります</p>
+        <button id="dom-button">テキスト変更</button>
+      </section>
+
+      <section class="card">
+        <h2>Async</h2>
+        <p id="async-text">待機中...</p>
+        <button id="async-button">1秒待って更新</button>
+      </section>
+
+      <section class="card">
+        <h2>Storage</h2>
+        <input id="storage-input" type="text" placeholder="保存する文字" />
+        <div class="row">
+          <button id="storage-save">保存</button>
+          <button id="storage-load">読み込み</button>
+          <button id="storage-clear">削除</button>
+        </div>
+        <p id="storage-result">未保存</p>
+      </section>
+
+      <section class="card">
+        <h2>Network (Fetch)</h2>
+        <p class="hint">ローカルサーバーで開くと動きます</p>
+        <button id="fetch-button">JSONを読む</button>
+        <pre id="fetch-result">未読込</pre>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>編集して確認 → メモを残す</p>
+    </footer>
+
+    <script src="src/main.js"></script>
+  </body>
+</html>
